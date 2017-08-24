@@ -1,5 +1,7 @@
 Welcome to the api-db wiki!
 
+This API is deployed through a Docker container, the Docker image producing specific container is build by the Dockerfile. 
+
 Build dedicated Docker image _(in the main folder)_ :
 
 `docker build -t ictapi .`
